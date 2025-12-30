@@ -1,0 +1,46 @@
+.box{
+    
+    display: flex;
+    justify-content: center;
+    padding: 3px;
+    margin: 3px;
+    color: rgb(242, 255, 4);
+}
+
+img{
+    height:200px;
+    width: 300px;
+    
+}
+body{
+    background-color: cornflowerblue;
+
+}
+
+
+h1{
+    color: rgb(6, 3, 71);
+}
+
+
+@media screen and (min-width: 640px) and (max-width: 760px) {
+    body{
+        background-color: rgb(255, 171, 46);
+    }
+    .box{
+        color:rgb(3, 3, 98) ;
+    }
+    h1{
+        color: blueviolet;
+    }
+    
+}
+
+
+@media screen and (max-width: 640px) {
+    .box{
+        flex-direction: column;
+    }
+    
+}
+

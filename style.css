@@ -1,0 +1,39 @@
+body{
+    background-color: blue;
+}
+
+.boxes{
+    width: 1000px;
+    height: 500px;
+    background-color: aqua;
+    display: flex;
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    padding: 3px;
+    margin: 3px;
+    background-color: blueviolet;
+  
+}
+
+@media screen and (min-width: 480px) and (max-width: 768px) {
+    body{
+        background-color: blanchedalmond;
+    }
+    
+}
+
+@media screen and (min-width: 480px) {
+    .boxes{
+        flex-direction: column;
+    }
+    
+}
+
+
+
+
+
+
